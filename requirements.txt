@@ -1,0 +1,4 @@
+weconnect-cupra-daern>=0.50.13
+Pillow>=11.0.0
+ascii-magic==1.6
+pyyaml>=6.0

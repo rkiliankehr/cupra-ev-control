@@ -1,0 +1,24 @@
+# Cupra WeConnect Configuration
+credentials:
+  username: "myuser@mailbox.org"
+  password: "mypwd" # Optional - will prompt if not provided
+
+vehicle:
+  vin: "YOUR_VIN_HERE" # Optional - uses first vehicle if not specified
+  nickname: "My Cupra Born" # Optional - for display purposes
+
+connection:
+  service: "MY_CUPRA" # MY_CUPRA, WE_CONNECT, or WE_CHARGE
+  timeout: 30 # Connection timeout in seconds
+  retry_attempts: 3
+
+defaults:
+  charge:
+    target_soc: 80
+    max_current: 6
+  climate:
+    temperature: 22
+    duration: 30
+  output:
+    format: "text" # text or json
+    save_path: "./cupra_data" # Default path for saved files
